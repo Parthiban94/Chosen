@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="faceSerumCollectionViewCell" customModule="ChosenDummy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="355" height="290"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="355" height="290"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="kGr-xA-L6b">
+                        <rect key="frame" x="0.0" y="177" width="355" height="50"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uvK-Yx-Ih1">
+                                <rect key="frame" x="0.0" y="0.0" width="355" height="25"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hre-dZ-X9k">
+                                <rect key="frame" x="0.0" y="25" width="355" height="25"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="nCJ-2F-QUF"/>
+                        </constraints>
+                    </stackView>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="njf-lz-25Q">
+                        <rect key="frame" x="0.0" y="0.0" width="355" height="175"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="175" id="xg0-qe-gOm"/>
+                        </constraints>
+                    </imageView>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="uRi-QI-sGm">
+                        <rect key="frame" x="117.66666666666669" y="244" width="120" height="35"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="35" id="dS1-cw-GaY"/>
+                            <constraint firstAttribute="width" constant="120" id="o2S-UM-55q"/>
+                        </constraints>
+                        <state key="normal" title="Button"/>
+                        <buttonConfiguration key="configuration" style="gray" title="Add to Cart"/>
+                        <connections>
+                            <action selector="faceSerumBtn:" destination="gTV-IL-0wX" eventType="touchUpInside" id="5wU-Qk-TZi"/>
+                        </connections>
+                    </button>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="kGr-xA-L6b" secondAttribute="trailing" id="2Mr-EF-pJV"/>
+                <constraint firstItem="njf-lz-25Q" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="7Ig-cf-fwc"/>
+                <constraint firstAttribute="trailing" secondItem="njf-lz-25Q" secondAttribute="trailing" id="8nx-8g-DcV"/>
+                <constraint firstItem="kGr-xA-L6b" firstAttribute="top" secondItem="njf-lz-25Q" secondAttribute="bottom" constant="2" id="AWO-58-jsf"/>
+                <constraint firstItem="uRi-QI-sGm" firstAttribute="top" secondItem="kGr-xA-L6b" secondAttribute="bottom" constant="17" id="FdZ-Gx-OEl"/>
+                <constraint firstItem="njf-lz-25Q" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="LT7-eC-Q0L"/>
+                <constraint firstItem="uRi-QI-sGm" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="OXF-Nq-RXq"/>
+                <constraint firstItem="kGr-xA-L6b" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="RbX-La-82A"/>
+            </constraints>
+            <size key="customSize" width="355" height="290"/>
+            <connections>
+                <outlet property="faceSerumImage" destination="njf-lz-25Q" id="0Rw-0i-0zA"/>
+                <outlet property="faceSerumPrice" destination="hre-dZ-X9k" id="Lsd-lB-GBg"/>
+                <outlet property="faceSerumTitle" destination="uvK-Yx-Ih1" id="YQY-lw-BAi"/>
+            </connections>
+            <point key="canvasLocation" x="370.2290076335878" y="233.09859154929578"/>
+        </collectionViewCell>
+    </objects>
+</document>

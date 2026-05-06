@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="hairCareTableCollectionViewCell" customModule="ChosenDummy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="367" height="286"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="367" height="286"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="demo" translatesAutoresizingMaskIntoConstraints="NO" id="dQZ-ow-ECW">
+                        <rect key="frame" x="0.0" y="0.0" width="367" height="175"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="175" id="PZH-Ye-CLh"/>
+                        </constraints>
+                    </imageView>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="Gqq-4E-el8">
+                        <rect key="frame" x="0.0" y="178" width="367" height="50"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VR3-gn-WdQ">
+                                <rect key="frame" x="0.0" y="0.0" width="367" height="25"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="i9F-a1-9y9">
+                                <rect key="frame" x="0.0" y="25" width="367" height="25"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="Cuw-Eh-yOe"/>
+                        </constraints>
+                    </stackView>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="VJO-n8-hvG">
+                        <rect key="frame" x="123.66666666666669" y="241" width="120" height="35"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="120" id="3WT-t1-MNk"/>
+                            <constraint firstAttribute="height" constant="35" id="aQ3-dL-VhM"/>
+                        </constraints>
+                        <state key="normal" title="Button"/>
+                        <buttonConfiguration key="configuration" style="gray" title="Add to Cart"/>
+                        <connections>
+                            <action selector="addCartButton:" destination="gTV-IL-0wX" eventType="touchUpInside" id="24R-9I-4di"/>
+                        </connections>
+                    </button>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="tintColor" systemColor="tintColor"/>
+            <constraints>
+                <constraint firstItem="dQZ-ow-ECW" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="51Y-0J-kfT"/>
+                <constraint firstItem="Gqq-4E-el8" firstAttribute="top" secondItem="dQZ-ow-ECW" secondAttribute="bottom" constant="3" id="DQk-zz-2lb"/>
+                <constraint firstAttribute="trailing" secondItem="dQZ-ow-ECW" secondAttribute="trailing" id="FgT-JZ-LtU"/>
+                <constraint firstAttribute="trailing" secondItem="Gqq-4E-el8" secondAttribute="trailing" id="bPJ-gy-kkG"/>
+                <constraint firstItem="VJO-n8-hvG" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="f76-KI-1Fp"/>
+                <constraint firstItem="Gqq-4E-el8" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="h3R-vE-I8r"/>
+                <constraint firstItem="dQZ-ow-ECW" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="l0i-WR-rhP"/>
+                <constraint firstItem="VJO-n8-hvG" firstAttribute="top" secondItem="Gqq-4E-el8" secondAttribute="bottom" constant="13" id="p0b-wV-beu"/>
+            </constraints>
+            <size key="customSize" width="367" height="286"/>
+            <connections>
+                <outlet property="haircareImageView" destination="dQZ-ow-ECW" id="ufc-dh-WUp"/>
+                <outlet property="haircareTitleLabel" destination="VR3-gn-WdQ" id="X4z-vq-bft"/>
+                <outlet property="priceLabel" destination="i9F-a1-9y9" id="KZI-Uk-2lx"/>
+            </connections>
+            <point key="canvasLocation" x="283.20610687022901" y="230.28169014084509"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="demo" width="137.5" height="91.5"/>
+        <systemColor name="tintColor">
+            <color red="0.0" green="0.47843137250000001" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

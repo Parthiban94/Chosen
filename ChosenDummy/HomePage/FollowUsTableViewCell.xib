@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="120" id="KGk-i7-Jjw" customClass="FollowUsTableViewCell" customModule="ChosenDummy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="431" height="120"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="431" height="120"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5s2-ii-abd">
+                        <rect key="frame" x="5" y="5" width="421" height="50"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="cLN-Ap-L53"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="zej-yC-8i0">
+                        <rect key="frame" x="80" y="60" width="271" height="55"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="PzB-7j-CKB">
+                                <rect key="frame" x="0.0" y="0.0" width="38.666666666666664" height="55"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="Button"/>
+                                <connections>
+                                    <action selector="facebookButton:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="Zdi-lt-qZw"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="42Z-Vj-xXx">
+                                <rect key="frame" x="38.666666666666671" y="0.0" width="38.666666666666671" height="55"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <connections>
+                                    <action selector="instagramButton:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="iBN-BQ-Ier"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9h4-Uy-fOn">
+                                <rect key="frame" x="77.333333333333343" y="0.0" width="38.666666666666657" height="55"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <connections>
+                                    <action selector="twitterButton:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="Gku-i8-GVc"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gpB-1R-wEd">
+                                <rect key="frame" x="116" y="0.0" width="39" height="55"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <connections>
+                                    <action selector="youtubeButton:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="ig6-Mx-Dkb"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5jE-Vc-jis">
+                                <rect key="frame" x="155" y="0.0" width="38.666666666666657" height="55"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <connections>
+                                    <action selector="pinterstButton:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="nSt-oy-qTA"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gCK-p3-969">
+                                <rect key="frame" x="193.66666666666669" y="0.0" width="38.666666666666657" height="55"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <connections>
+                                    <action selector="callButton:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="qOa-ds-HhN"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="goc-AH-xDe">
+                                <rect key="frame" x="232.33333333333331" y="0.0" width="38.666666666666686" height="55"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="Button"/>
+                                <connections>
+                                    <action selector="GmailButton:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="8z1-tn-1Db"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                    </stackView>
+                </subviews>
+                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="zej-yC-8i0" secondAttribute="bottom" constant="5" id="1uf-Pw-Oon"/>
+                    <constraint firstAttribute="trailing" secondItem="zej-yC-8i0" secondAttribute="trailing" constant="80" id="HeG-gN-37U"/>
+                    <constraint firstItem="5s2-ii-abd" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="5" id="PfX-cj-ToF"/>
+                    <constraint firstItem="5s2-ii-abd" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="5" id="QJP-gj-NY7"/>
+                    <constraint firstItem="zej-yC-8i0" firstAttribute="top" secondItem="5s2-ii-abd" secondAttribute="bottom" constant="5" id="dWo-Dd-Fkf"/>
+                    <constraint firstAttribute="trailing" secondItem="5s2-ii-abd" secondAttribute="trailing" constant="5" id="qn0-2z-hbh"/>
+                    <constraint firstItem="zej-yC-8i0" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="80" id="vSr-JA-MnX"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="FollowUsTitlelbl" destination="5s2-ii-abd" id="MvN-w0-3d2"/>
+                <outlet property="callBtn" destination="gCK-p3-969" id="2RT-LI-BOO"/>
+                <outlet property="facebookBtn" destination="PzB-7j-CKB" id="BdE-lN-cBb"/>
+                <outlet property="gmailBtn" destination="goc-AH-xDe" id="qY2-4H-Ecs"/>
+                <outlet property="instagramBtn" destination="42Z-Vj-xXx" id="aZA-7d-Sxn"/>
+                <outlet property="pinterstBtn" destination="5jE-Vc-jis" id="Xaf-SN-jho"/>
+                <outlet property="twitterBtn" destination="9h4-Uy-fOn" id="nkg-UV-dKb"/>
+                <outlet property="youtubeBtn" destination="gpB-1R-wEd" id="JFy-6P-Mwn"/>
+            </connections>
+            <point key="canvasLocation" x="144.27480916030532" y="90.140845070422543"/>
+        </tableViewCell>
+    </objects>
+</document>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "2BD5D09E-578C-4490-8E0A-D40A59A45514"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "9F9E8FED-3B05-4FBF-834C-52D3E6698F9C"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "ChosenDummy/HomePage/DeliveryTableViewCell.swift"
+            startingColumnNumber = "35"
+            endingColumnNumber = "35"
+            startingLineNumber = "54"
+            endingLineNumber = "54"
+            landmarkName = "playAnimation(name:in:)"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

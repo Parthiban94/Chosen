@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="350" id="KGk-i7-Jjw" customClass="CuratorChoiceTableViewCell" customModule="ChosenDummy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="366" height="350"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="366" height="350"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="02H-3f-Hum">
+                        <rect key="frame" x="0.0" y="0.0" width="366" height="45"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0FV-zc-Pux">
+                                <rect key="frame" x="2" y="3" width="209" height="39"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="0FV-zc-Pux" firstAttribute="top" secondItem="02H-3f-Hum" secondAttribute="top" constant="3" id="ICA-6k-3yW"/>
+                            <constraint firstAttribute="bottom" secondItem="0FV-zc-Pux" secondAttribute="bottom" constant="3" id="OVd-IR-UqI"/>
+                            <constraint firstAttribute="height" constant="45" id="QHf-gd-59a"/>
+                            <constraint firstAttribute="trailing" secondItem="0FV-zc-Pux" secondAttribute="trailing" constant="155" id="f1Y-L3-paw"/>
+                            <constraint firstItem="0FV-zc-Pux" firstAttribute="leading" secondItem="02H-3f-Hum" secondAttribute="leading" constant="2" id="mzO-3J-hrt"/>
+                        </constraints>
+                    </view>
+                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="CPB-gA-ivo">
+                        <rect key="frame" x="0.0" y="50" width="366" height="300"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="qHb-rG-ozI">
+                            <size key="itemSize" width="128" height="128"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                    </collectionView>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="CPB-gA-ivo" firstAttribute="top" secondItem="02H-3f-Hum" secondAttribute="bottom" constant="5" id="1ek-1O-2yR"/>
+                    <constraint firstAttribute="bottom" secondItem="CPB-gA-ivo" secondAttribute="bottom" id="6nk-ba-qVE"/>
+                    <constraint firstItem="02H-3f-Hum" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="Zbr-Ml-nU5"/>
+                    <constraint firstAttribute="trailing" secondItem="CPB-gA-ivo" secondAttribute="trailing" id="aYA-qo-BWS"/>
+                    <constraint firstItem="CPB-gA-ivo" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="dbl-dH-Qd0"/>
+                    <constraint firstItem="02H-3f-Hum" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="tc1-Qj-Xsp"/>
+                    <constraint firstAttribute="trailing" secondItem="02H-3f-Hum" secondAttribute="trailing" id="wRD-dt-7MO"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="CuratorCollectionView" destination="CPB-gA-ivo" id="Rjw-c4-Ktl"/>
+                <outlet property="curatorsLabel" destination="0FV-zc-Pux" id="0SH-Xg-gug"/>
+            </connections>
+            <point key="canvasLocation" x="172.51908396946564" y="190.84507042253523"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

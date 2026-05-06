@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="superSaverCollectionViewCell" customModule="ChosenDummy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="372" height="299"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="372" height="299"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="uZK-fH-kPN">
+                        <rect key="frame" x="0.0" y="0.0" width="372" height="175"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="175" id="fYN-sg-hV6"/>
+                        </constraints>
+                    </imageView>
+                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="Dg7-YJ-hvd">
+                        <rect key="frame" x="0.0" y="177" width="372" height="50"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3qv-KV-vt3">
+                                <rect key="frame" x="0.0" y="0.0" width="372" height="25"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aud-lU-N8O">
+                                <rect key="frame" x="0.0" y="25" width="372" height="25"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="50" id="9Fg-hY-0Ux"/>
+                        </constraints>
+                    </stackView>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6Pt-R6-rfm">
+                        <rect key="frame" x="126" y="244" width="120" height="35"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="35" id="XDE-ub-evH"/>
+                            <constraint firstAttribute="width" constant="120" id="jnQ-py-8xl"/>
+                        </constraints>
+                        <state key="normal" title="Button"/>
+                        <buttonConfiguration key="configuration" style="gray" title="Add to Cart"/>
+                        <connections>
+                            <action selector="supersaverButton:" destination="gTV-IL-0wX" eventType="touchUpInside" id="2sk-mr-XmD"/>
+                        </connections>
+                    </button>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="Dg7-YJ-hvd" secondAttribute="trailing" id="3IA-Xp-edD"/>
+                <constraint firstItem="Dg7-YJ-hvd" firstAttribute="top" secondItem="uZK-fH-kPN" secondAttribute="bottom" constant="2" id="7Iq-G0-hfG"/>
+                <constraint firstAttribute="trailing" secondItem="uZK-fH-kPN" secondAttribute="trailing" id="B9t-O2-Sg3"/>
+                <constraint firstItem="uZK-fH-kPN" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="GCf-jI-eaN"/>
+                <constraint firstItem="Dg7-YJ-hvd" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="Q5k-yR-3DB"/>
+                <constraint firstItem="6Pt-R6-rfm" firstAttribute="top" secondItem="Dg7-YJ-hvd" secondAttribute="bottom" constant="17" id="eoE-M5-ccw"/>
+                <constraint firstItem="6Pt-R6-rfm" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="esf-Mg-clI"/>
+                <constraint firstItem="uZK-fH-kPN" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="rEH-kN-hlC"/>
+            </constraints>
+            <size key="customSize" width="372" height="299"/>
+            <connections>
+                <outlet property="SuperSaverImageView" destination="uZK-fH-kPN" id="N3l-0O-syg"/>
+                <outlet property="SuperSaverPricelbl" destination="aud-lU-N8O" id="xnE-tH-6li"/>
+                <outlet property="SuperSaverTitleLbl" destination="3qv-KV-vt3" id="c2c-J8-pTh"/>
+                <outlet property="superSaverAddCartBtn" destination="6Pt-R6-rfm" id="w6w-Rr-d5c"/>
+            </connections>
+            <point key="canvasLocation" x="329.7709923664122" y="244.71830985915494"/>
+        </collectionViewCell>
+    </objects>
+</document>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="HeaderCollectionViewCell" customModule="ChosenDummy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="WpW-Ba-kV5">
+                        <rect key="frame" x="0.0" y="0.0" width="100" height="100"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="3Bl-iC-uLk">
+                                <rect key="frame" x="5" y="5" width="90" height="90"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="OQP-c3-kej">
+                                        <rect key="frame" x="15" y="0.0" width="60" height="60"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="60" id="bPc-YR-Dxz"/>
+                                            <constraint firstAttribute="height" constant="60" id="sI5-Dq-CIv"/>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ftp-iE-QV1">
+                                        <rect key="frame" x="24.333333333333332" y="65" width="41.333333333333343" height="25"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="3Bl-iC-uLk" secondAttribute="trailing" constant="5" id="Iww-bp-q6V"/>
+                            <constraint firstAttribute="bottom" secondItem="3Bl-iC-uLk" secondAttribute="bottom" constant="5" id="dS9-RE-cTF"/>
+                            <constraint firstItem="3Bl-iC-uLk" firstAttribute="leading" secondItem="WpW-Ba-kV5" secondAttribute="leading" constant="5" id="dd5-4A-Hmt"/>
+                            <constraint firstItem="3Bl-iC-uLk" firstAttribute="top" secondItem="WpW-Ba-kV5" secondAttribute="top" constant="5" id="zAc-2A-7Qt"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="WpW-Ba-kV5" secondAttribute="bottom" id="C78-47-FXh"/>
+                <constraint firstAttribute="trailing" secondItem="WpW-Ba-kV5" secondAttribute="trailing" id="TSJ-0E-ks7"/>
+                <constraint firstItem="WpW-Ba-kV5" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="UqX-FP-gO7"/>
+                <constraint firstItem="WpW-Ba-kV5" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="wjK-D0-1Ig"/>
+            </constraints>
+            <size key="customSize" width="72" height="70"/>
+            <connections>
+                <outlet property="headerImageLabel" destination="Ftp-iE-QV1" id="TBA-jn-HWO"/>
+                <outlet property="headerImageView" destination="OQP-c3-kej" id="2wf-kf-ZxJ"/>
+                <outlet property="headerStackView" destination="3Bl-iC-uLk" id="ASR-3e-LNJ"/>
+            </connections>
+            <point key="canvasLocation" x="62.595419847328245" y="27.464788732394368"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

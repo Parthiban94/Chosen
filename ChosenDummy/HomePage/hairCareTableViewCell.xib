@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="325" id="KGk-i7-Jjw" customClass="hairCareTableViewCell" customModule="ChosenDummy" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="263" height="325"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="263" height="325"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="yGC-tT-VCL">
+                        <rect key="frame" x="0.0" y="38" width="263" height="287"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="GRZ-b9-tXB">
+                            <size key="itemSize" width="128" height="128"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                    </collectionView>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="9bC-Q4-6a5">
+                        <rect key="frame" x="0.0" y="0.0" width="263" height="35"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="H9N-m7-8tc">
+                                <rect key="frame" x="5" y="5" width="101" height="25"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Uby-GY-1fD">
+                                <rect key="frame" x="216" y="3" width="44" height="29"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <connections>
+                                    <action selector="hairCairArrowButton:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="7Wj-mu-dqz"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="H9N-m7-8tc" secondAttribute="trailing" constant="157" id="0ju-fb-NTH"/>
+                            <constraint firstItem="H9N-m7-8tc" firstAttribute="top" secondItem="9bC-Q4-6a5" secondAttribute="top" constant="5" id="9aP-Aa-oS7"/>
+                            <constraint firstItem="Uby-GY-1fD" firstAttribute="top" secondItem="9bC-Q4-6a5" secondAttribute="top" constant="3" id="C4d-5E-J8W"/>
+                            <constraint firstItem="Uby-GY-1fD" firstAttribute="leading" secondItem="H9N-m7-8tc" secondAttribute="trailing" constant="110" id="Dnb-S7-Cn2"/>
+                            <constraint firstItem="H9N-m7-8tc" firstAttribute="leading" secondItem="9bC-Q4-6a5" secondAttribute="leading" constant="5" id="FXx-ra-A8I"/>
+                            <constraint firstAttribute="bottom" secondItem="Uby-GY-1fD" secondAttribute="bottom" constant="3" id="I2s-Iw-MGX"/>
+                            <constraint firstAttribute="height" constant="35" id="SQO-WY-xQ4"/>
+                            <constraint firstAttribute="trailing" secondItem="Uby-GY-1fD" secondAttribute="trailing" constant="3" id="Uro-nS-AIz"/>
+                            <constraint firstAttribute="bottom" secondItem="H9N-m7-8tc" secondAttribute="bottom" constant="5" id="stt-3U-h3W"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="yGC-tT-VCL" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="0b0-46-UnA"/>
+                    <constraint firstAttribute="bottom" secondItem="yGC-tT-VCL" secondAttribute="bottom" id="P72-AU-5e2"/>
+                    <constraint firstItem="yGC-tT-VCL" firstAttribute="top" secondItem="9bC-Q4-6a5" secondAttribute="bottom" constant="3" id="YiO-he-UQG"/>
+                    <constraint firstItem="9bC-Q4-6a5" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="ZWT-8A-CZB"/>
+                    <constraint firstItem="9bC-Q4-6a5" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="gqf-vO-rae"/>
+                    <constraint firstAttribute="trailing" secondItem="9bC-Q4-6a5" secondAttribute="trailing" id="huK-Xk-RPk"/>
+                    <constraint firstAttribute="trailing" secondItem="yGC-tT-VCL" secondAttribute="trailing" id="wfM-mr-ZDe"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="haiirCareView" destination="9bC-Q4-6a5" id="Av9-YT-W3C"/>
+                <outlet property="hairCairTitleLabel" destination="H9N-m7-8tc" id="2ff-M5-5Dp"/>
+                <outlet property="hairCareCollectionView" destination="yGC-tT-VCL" id="7ch-3u-zps"/>
+                <outlet property="haircareArrowBtn" destination="Uby-GY-1fD" id="VaS-fQ-dxd"/>
+            </connections>
+            <point key="canvasLocation" x="-38.931297709923662" y="162.32394366197184"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
